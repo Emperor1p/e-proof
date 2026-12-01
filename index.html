@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ayoola Peter Adewale: earnings proof across Fiverr, Upwork and offline clients.">
+<title>Earnings Proof</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, shown to clients: confident, modern fintech
+   IDEA a live earnings statement you can slice by platform and status
+   PICTURE giant counting total + platform split bar in a deep green hero; account bars beneath
+   COLOUR deep emerald hero, lime accent for money, white/near-black content, amber for active
+   TYPE Sora display + Inter text
+   LAYOUT sticky bar; hero = profile left, total + split right; filters; bars; card grid; about */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08110d);--ink:light-dark(#0c1a14,#e9f3ee);--mute:light-dark(#54645c,#93a89d);
+--line:light-dark(#e3ebe6,#1c2c24);--soft:light-dark(#f2f7f4,#0f1c16);--card:light-dark(#ffffff,#0d1813);
+--hero:#05301f;--hero2:#0a4a31;--lime:#c6f35b;--green:light-dark(#0b8a52,#46d98f);--amber:light-dark(#b86e00,#ffb547);--amberbg:light-dark(#fff1dc,#2a1d08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.g{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3,.num{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--hero) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+nav b{font-family:Sora,sans-serif;font-weight:700;font-size:17px;white-space:nowrap}
+nav b span{color:var(--lime)}
+nav .links{display:flex;gap:4px}
+nav a{color:#d9eee3;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;font-weight:500}
+nav a:hover{background:rgb(255 255 255 / .1);color:#fff}
+nav a.cta{background:var(--lime);color:#05301f;font-weight:600}
+.hero{background:radial-gradient(120% 90% at 100% 0%,var(--hero2),var(--hero) 60%);color:#fff;padding-block:clamp(32px,5vw,64px) clamp(36px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.me{display:flex;gap:22px;align-items:center}
+.face{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:4px solid var(--lime);flex:none}
+.hero h1{font-size:clamp(30px,4.2vw,48px);font-weight:700}
+.role{margin:10px 0 0;color:#cfe7da;font-size:17px;max-width:46ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{border:1px solid rgb(255 255 255 / .22);border-radius:999px;padding:5px 12px;font-size:14px;color:#e6f5ec}
+.stat{background:rgb(255 255 255 / .06);border:1px solid rgb(255 255 255 / .14);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.stat .lbl{color:#cfe7da;font-size:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stat .num{font-size:clamp(46px,7.5vw,84px);font-weight:800;color:var(--lime);margin:8px 0 4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 22px}
+.split2 div{background:rgb(255 255 255 / .06);border-radius:12px;padding:12px 14px}
+.split2 small{display:block;color:#cfe7da;font-size:14px}
+.split2 strong{font:700 22px Sora,sans-serif;white-space:nowrap}
+.split2 .a strong{color:#ffc56b}
+.pbar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:rgb(255 255 255 / .08);gap:2px}
+.pbar button{border:0;padding:0;height:100%;transition:width .5s ease,opacity .2s}
+.pbar button:hover{opacity:.8}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:#e6f5ec}
+.pkey button{background:none;border:0;padding:4px 0;display:flex;align-items:center;gap:7px;color:inherit}
+.pkey i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.controls{position:sticky;top:calc(60px + env(safe-area-inset-top,0px));z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.controls .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding-block:12px}
+.seg{display:flex;background:var(--soft);border-radius:999px;padding:4px;gap:2px;overflow-x:auto}
+.seg button{border:0;background:none;border-radius:999px;padding:8px 14px;font-size:15px;font-weight:500;color:var(--mute);white-space:nowrap;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:hover:not([aria-pressed=true]){color:var(--ink)}
+select{font:500 15px Inter,sans-serif;color:var(--ink);background:var(--soft);border:0;border-radius:999px;padding:10px 14px;min-height:44px}
+.clear{border:0;background:var(--amberbg);color:var(--amber);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px}
+.count{margin-left:auto;color:var(--mute);font-size:15px}
+section{padding-block:clamp(32px,4.5vw,56px)}
+h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+.sub{color:var(--mute);margin:8px 0 24px}
+.bars{display:grid;gap:6px}
+.row{display:grid;grid-template-columns:minmax(9em,14em) minmax(0,1fr) 9em;gap:16px;align-items:center;border:0;background:none;text-align:left;padding:10px 12px;border-radius:12px;width:100%}
+.row:hover,.row[aria-pressed=true]{background:var(--soft)}
+.row b{font-weight:600;display:block}.row small{color:var(--mute);font-size:14px}
+.track{height:14px;border-radius:999px;background:var(--soft);display:flex;overflow:hidden}
+.row:hover .track,.row[aria-pressed=true] .track{background:var(--bg)}
+.fill{background:var(--green);transition:width .6s ease}
+.pend{background:repeating-linear-gradient(-45deg,var(--amber) 0 5px,transparent 5px 9px);transition:width .6s ease}
+.val{font:700 18px Sora,sans-serif;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.val small{display:block;font:500 13px Inter,sans-serif;color:var(--amber)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px -12px rgb(5 48 31 / .35)}
+.shot{border:0;padding:0;display:block;width:100%;height:210px;background:var(--soft);position:relative;cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}
+.shot:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+.badge{position:absolute;left:10px;top:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--green);color:#fff}
+.badge.act{background:var(--amber);color:#1b1000}
+.plat{position:absolute;right:10px;top:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.info .acc{font-size:14px;color:var(--mute)}
+.info h3{font:600 17px Inter,sans-serif;letter-spacing:0;line-height:1.35}
+.amt{font:700 26px Sora,sans-serif;color:var(--green);white-space:nowrap}
+.amt.act{color:var(--amber)}
+dl{margin:auto 0 0;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:4px 12px;font-size:14px;border-top:1px solid var(--line);padding-top:10px}
+dt{color:var(--mute)}dd{margin:0;font-weight:600;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px;border:1px dashed var(--line);border-radius:16px}
+.note{background:var(--soft);border-radius:16px;padding:18px 20px;color:var(--mute);font-size:15px;margin:0}
+.note b{color:var(--ink)}
+.about .wrap>div{max-width:760px}
+.about p{font-size:17px;margin:14px 0 0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block}
+.pics img:last-child{margin-top:36px}
+.sk{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sk span{background:var(--soft);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+footer{background:var(--hero);color:#cfe7da;font-size:14px;padding-block:24px calc(24px + env(safe-area-inset-bottom,0px))}
+dialog{border:0;padding:0;background:transparent;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
+dialog::backdrop{background:rgb(3 14 9 / .92)}
+.lbw{height:100%;display:grid;grid-template-rows:1fr auto;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px))}
+.lbimg{display:flex;align-items:center;justify-content:center;min-height:0;position:relative}
+.lbimg img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;background:#fff}
+.lbbar{display:flex;align-items:center;gap:12px;color:#fff;padding-top:12px;max-width:1100px;width:100%;margin:0 auto}
+.lbbar p{margin:0;flex:1}.lbbar small{color:#a9c4b6;display:block}
+.lbbar button{border:0;border-radius:999px;min-width:44px;height:44px;padding:0 14px;background:rgb(255 255 255 / .12);color:#fff;font-weight:600}
+.lbbar button.x{background:var(--lime);color:#05301f}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.about .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){nav .links a:not(.cta){display:none}.face{width:84px;height:84px;border-width:3px}.me{align-items:flex-start;gap:16px}.role{font-size:15px}.row{grid-template-columns:minmax(0,1fr) auto;padding:10px 8px}.row .track{grid-column:1/-1;grid-row:2}.count{margin-left:0;width:100%}.controls{position:static}.controls .wrap{gap:8px}.shot{height:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill,.pend,.pbar button,.card{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="g"><div class="wrap">
+  <b>Ayoola <span>Peter</span></b>
+  <div class="links"><a href="#accounts">Accounts</a><a href="#proof">Proof</a><a href="#about">About</a><a class="cta" href="#proof">See proof</a></div>
+</div></nav>
+
+<header class="hero g" id="top"><div class="wrap">
+  <div>
+    <div class="me">
+      <img class="face" src="img/peter-1.jpg" alt="Ayoola Peter Adewale">
+      <div>
+        <h1>Ayoola Peter Adewale</h1>
+        <p class="role">Full-stack developer, AI automation expert, website developer and software engineer with project management experience.</p>
+      </div>
+    </div>
+    <div class="tags"><span>n8n</span><span>Make.com</span><span>FlutterFlow</span><span>Bubble</span><span>Base44</span><span>Monday CRM</span><span>Notion</span></div>
+  </div>
+  <div class="stat">
+    <div class="lbl"><span id="statLbl">Total earned, January to November 2026</span><span id="statN"></span></div>
+    <div class="num" id="big">$0</div>
+<div style="height:14px"></div>
+    <div class="pbar" id="pbar"></div>
+    <div class="pkey" id="pkey"></div>
+  </div>
+</div></header>
+
+<div class="controls g"><div class="wrap">
+  <div class="seg" id="fPlat" role="group" aria-label="Platform"></div>
+  <select id="sort" aria-label="Sort proofs"><option value="amt">Highest amount</option><option value="acc">By account</option><option value="low">Lowest amount</option></select>
+  <button class="clear" id="clr" hidden>Clear filters</button>
+  <span class="count" id="count"></span>
+</div></div>
+
+<section class="g" id="accounts"><div class="wrap">
+  <h2>By account</h2>
+  <p class="sub">Tap an account to see only its proof. Tap it again to show everything.</p>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="g" id="proof" style="padding-top:0"><div class="wrap">
+  <h2>Screenshots</h2>
+  <p class="sub">Every figure is copied from the screenshot on its card. Tap any screenshot to open it full size.</p>
+  <div class="cards" id="cards"></div>
+  <p class="note" style="margin-top:28px"><b>Reading Fiverr's figures.</b> "Earnings to date" is everything earned since joining, including money already withdrawn. "Being cleared" is finished work already counted in earnings. On the July screenshot, "Payments for active orders" were orders still in progress at the time. They have since been completed and are counted as earned.</p>
+</div></section>
+
+<section class="about g" id="about" style="background:var(--soft)"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p>I'm Ayoola Peter Adewale. I build full-stack web and mobile apps and AI automations, and I manage projects from brief to delivery for clients on Fiverr, Upwork and directly.</p>
+    <div class="sk"><span>Full-stack development</span><span>AI automation</span><span>Websites</span><span>Mobile apps</span><span>CRM setup</span><span>Project management</span></div>
+  </div>
+</div></section>
+
+<footer class="g"><div class="wrap">Ayoola Peter Adewale · Earnings proof · Last updated December 2026</div></footer>
+
+<dialog id="lb" aria-label="Screenshot viewer"><div class="lbw">
+  <div class="lbimg" id="lbArea"><img id="lbImg" alt=""></div>
+  <div class="lbbar">
+    <button id="lbPrev" aria-label="Previous screenshot">&#8592;</button>
+    <p><span id="lbCap"></span><small id="lbSub"></small></p>
+    <button id="lbNext" aria-label="Next screenshot">&#8594;</button>
+    <button class="x" id="lbX">Close</button>
+  </div>
+</div></dialog>
+
+<script>
+{
+/* ADD NEW PROOF: put the image in img/, then add one line below.
+   platform: "Fiverr" | "Upwork" | "Offline". Use earned for paid money, active for orders in progress. */
+const P = [
+  {acc:"Lordy account", tag:"Fiverr seller", platform:"Fiverr", img:"img/lordy-dashboard-july.png", title:"Earnings dashboard", when:"As of July 2026", earned:11546.80, rows:[["Earnings to date",7706.80],["Orders in progress in July, now completed (2)",3840],["Withdrawn to date",7422.14]]},
+  {acc:"Second account", tag:"February orders", platform:"Fiverr", img:"img/feb-order-1000.png", title:"Monday CRM, ClickUp, Notion and Make.com setup", when:"February 2026", earned:1000, rows:[["Order total",1000]]},
+  {acc:"Second account", tag:"February orders", platform:"Fiverr", img:"img/feb-order-700.png", title:"n8n YouTube automation, workflow chatbot and Monday CRM", when:"February 2026", earned:700, rows:[["Order total",700]]},
+  {acc:"Maxwel account", tag:"Active Level One seller", platform:"Fiverr", img:"img/maxwel-dashboard.jpg", title:"Earnings dashboard", when:"Since joining", earned:556, rows:[["Earnings to date",556],["Withdrawn to date",73.01],["Available balance",7.39]]},
+  {acc:"Another Fiverr account", tag:"Fiverr seller", platform:"Fiverr", img:"img/fiverr-dashboard-380.jpg", title:"Earnings dashboard", when:"Since joining", earned:380, rows:[["Earnings to date",380],["Being cleared (2)",160],["Available balance",0]]},
+  {acc:"Ken Jerry account", tag:"Base44, FlutterFlow, Bubble", platform:"Fiverr", img:"img/kenjerry-base44-200.png", title:"FlutterFlow, Bubble and Base44 app build", when:"Order receipt", earned:200, rows:[["Order total",200]]},
+  {acc:"Lina account", tag:"Fiverr seller", platform:"Fiverr", img:"img/lina-orders-in-progress.png", title:"Two orders, completed", when:"Completed orders", earned:100, rows:[["Order 1",50],["Order 2",50]]},
+  {acc:"Lina account", tag:"Fiverr seller", platform:"Fiverr", img:"img/lina-offer-30.png", title:"Arts & crafts order, completed", when:"Completed order", earned:30, rows:[["Order price",30]]},
+  {acc:"Offline clients", tag:"Paid directly", platform:"Offline", img:"img/offline-client-606.png", title:"Offline client payment", when:"Money received", earned:606.19, rows:[["Received",606.19]]},
+  {acc:"Upwork", tag:"Upwork freelancer", platform:"Upwork", img:"img/upwork-offer-20.jpg", title:"Mock voice call (Diesel), milestone 1", when:"Completed milestone", earned:20, rows:[["Est. budget",20],["Project funds",20]]}
+];
+const PC = {Fiverr:"#46d98f", Upwork:"#c6f35b", Offline:"#ffb547"};
+const $ = id => document.getElementById(id);
+const usd = n => "$" + n.toLocaleString("en-US",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const E = p => p.earned||0, A = p => p.active||0, T = p => E(p)+A(p);
+const st = {plat:"All", stat:"All", acc:null, sort:"amt"};
+let shown = [];
+try { const s = JSON.parse(localStorage.getItem("ep-sort")); if (s) st.sort = s; } catch(e) {}
+$("sort").value = st.sort;
+
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let cur = 0, raf;
+function countTo(v){
+  cancelAnimationFrame(raf);
+  if (reduce){ cur=v; $("big").textContent=usd(v); return; }
+  const from=cur, t0=performance.now(), d=900;
+  const step=t=>{const k=Math.min(1,(t-t0)/d), e=1-(1-k)**3; cur=from+(v-from)*e; $("big").textContent=usd(Math.round(cur*100)/100); if(k<1) raf=requestAnimationFrame(step); else cur=v;};
+  raf=requestAnimationFrame(step);
+}
+
+function seg(el, opts, key){
+  el.innerHTML = opts.map(o=>`<button data-v="${o}" aria-pressed="${st[key]===o}">${o}</button>`).join("");
+  el.onclick = e => { const b=e.target.closest("button"); if(!b) return; st[key]=b.dataset.v; render(); };
+}
+
+function render(){
+  seg($("fPlat"), ["All","Fiverr","Upwork","Offline"], "plat");
+  const byPS = P.filter(p => (st.plat==="All"||p.platform===st.plat));
+  const pick = p => st.stat==="Earned" ? {...p, active:0} : st.stat==="Active" ? {...p, earned:0} : p;
+  const vis = byPS.map(pick).filter(p => T(p)>0);
+  const list = vis.filter(p => !st.acc || p.acc===st.acc);
+
+  const e = list.reduce((s,p)=>s+E(p),0), a = list.reduce((s,p)=>s+A(p),0);
+  countTo(e+a);
+  $("statLbl").textContent = st.acc ? st.acc : (st.plat==="All" ? "Total earned, January to November 2026" : st.plat + " total");
+  $("statN").textContent = list.length + " proof" + (list.length===1?"":"s");
+
+  const plats = ["Fiverr","Upwork","Offline"].map(n=>({n, v:P.filter(p=>p.platform===n).map(pick).reduce((s,p)=>s+T(p),0)}));
+  const all = plats.reduce((s,x)=>s+x.v,0) || 1;
+  $("pbar").innerHTML = plats.filter(x=>x.v).map(x=>`<button data-p="${x.n}" title="${x.n}: ${usd(x.v)}" aria-label="Show ${x.n}" style="width:${x.v/all*100}%;background:${PC[x.n]};opacity:${st.plat==="All"||st.plat===x.n?1:.3}"></button>`).join("");
+  $("pkey").innerHTML = plats.map(x=>`<button data-p="${x.n}"><i style="background:${PC[x.n]}"></i>${x.n} ${usd(x.v)}</button>`).join("");
+
+  const accs = [...new Set(vis.map(p=>p.acc))].map(n=>{const ps=vis.filter(p=>p.acc===n); return {n, tag:ps[0].tag, e:ps.reduce((s,p)=>s+E(p),0), a:ps.reduce((s,p)=>s+A(p),0)};}).sort((x,y)=>(y.e+y.a)-(x.e+x.a));
+  const mx = Math.max(1,...accs.map(x=>x.e+x.a));
+  $("bars").innerHTML = accs.length ? accs.map(x=>`
+    <button class="row" data-acc="${esc(x.n)}" aria-pressed="${st.acc===x.n}">
+      <span><b>${esc(x.n)}</b><small>${esc(x.tag)}</small></span>
+      <span class="track"><span class="fill" style="width:${x.e/mx*100}%"></span><span class="pend" style="width:${x.a/mx*100}%"></span></span>
+      <span class="val">${usd(x.e+x.a)}${x.a&&x.e?`<small>${usd(x.a)} active</small>`:x.a?`<small>active</small>`:""}</span>
+    </button>`).join("") : `<div class="empty">Nothing matches these filters.</div>`;
+
+  shown = [...list];
+  if (st.sort==="amt") shown.sort((x,y)=>T(y)-T(x));
+  if (st.sort==="low") shown.sort((x,y)=>T(x)-T(y));
+  if (st.sort==="acc") shown.sort((x,y)=>x.acc.localeCompare(y.acc));
+  $("cards").innerHTML = shown.length ? shown.map((p,i)=>{const act=!E(p); return `
+    <article class="card">
+      <button class="shot" data-i="${i}" aria-label="Open ${esc(p.title)} full size"><img src="${esc(p.img)}" alt="${esc(p.acc)}: ${esc(p.title)}" loading="lazy"><span class="badge ${act?"act":""}">${act?"Active":"Earned"}</span><span class="plat">${esc(p.platform)}</span></button>
+      <div class="info"><span class="acc">${esc(p.acc)} · ${esc(p.when)}</span><h3>${esc(p.title)}</h3>
+        <span class="amt ${act?"act":""}">${usd(T(p))}</span>
+        <dl>${p.rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${usd(r[1])}</dd>`).join("")}</dl></div>
+    </article>`;}).join("") : `<div class="empty">Nothing matches these filters. <button class="clear" data-clear>Clear filters</button></div>`;
+
+  $("count").textContent = `Showing ${shown.length} of ${P.length} proofs`;
+  $("clr").hidden = st.plat==="All" && st.stat==="All" && !st.acc;
+}
+
+const reset = () => { st.plat="All"; st.stat="All"; st.acc=null; render(); };
+$("clr").onclick = reset;
+$("sort").onchange = e => { st.sort=e.target.value; try{localStorage.setItem("ep-sort",JSON.stringify(st.sort))}catch(_){}; render(); };
+$("bars").onclick = e => { const b=e.target.closest(".row"); if(!b) return; st.acc = st.acc===b.dataset.acc ? null : b.dataset.acc; render(); $("proof").scrollIntoView({behavior:reduce?"auto":"smooth"}); };
+const platClick = e => { const b=e.target.closest("[data-p]"); if(!b) return; st.plat = st.plat===b.dataset.p ? "All" : b.dataset.p; st.acc=null; render(); };
+$("pbar").onclick = platClick; $("pkey").onclick = platClick;
+
+const lb=$("lb"); let li=0;
+function show(i){ li=(i+shown.length)%shown.length; const p=shown[li]; $("lbImg").src=p.img; $("lbImg").alt=p.title; $("lbCap").textContent=`${p.title} · ${usd(T(p))}`; $("lbSub").textContent=`${p.acc} · ${p.when} · ${li+1} of ${shown.length}`; }
+$("cards").onclick = e => { if(e.target.closest("[data-clear]")) return reset(); const b=e.target.closest(".shot"); if(!b) return; show(+b.dataset.i); lb.showModal(); };
+$("lbPrev").onclick=()=>show(li-1); $("lbNext").onclick=()=>show(li+1); $("lbX").onclick=()=>lb.close();
+$("lbArea").onclick = e => { if(e.target.id==="lbArea") lb.close(); };
+lb.addEventListener("keydown", e => { if(e.key==="ArrowLeft") show(li-1); if(e.key==="ArrowRight") show(li+1); });
+let tx=null;
+lb.addEventListener("touchstart", e => { tx=e.touches[0].clientX; }, {passive:true});
+lb.addEventListener("touchend", e => { if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) show(li+(dx<0?1:-1)); tx=null; });
+
+render();
+}
+</script>
+</body>
+</html>
